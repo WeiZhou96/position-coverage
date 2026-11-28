@@ -1,0 +1,37 @@
+{
+ "arm": "A",
+ "name": "ivA23",
+ "items": "data/e3/train_23.jsonl",
+ "seed": 1,
+ "model": "internvl35_8b_t1",
+ "teacher_dir": null,
+ "answer_from_reads": false,
+ "n_items": 11600,
+ "steps": 725,
+ "micro": 8,
+ "accum": 2,
+ "n_lora_modules": 252,
+ "n_lora_params": 43646976,
+ "hp": {
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "lr": 0.0001,
+  "warmup_frac": 0.03,
+  "items_per_step": 16,
+  "weight_decay": 0.0,
+  "grad_clip": 1.0,
+  "epochs": 1,
+  "kd_weight": 1.0,
+  "interaction_weight": 0.25,
+  "epsilon": 0.01,
+  "huber_delta": 1.0,
+  "rep_weight": 1.0
+ },
+ "rep_layers": [
+  18,
+  27
+ ],
+ "train_minutes": 104.7,
+ "peak_mem_gb": 22.4
+}

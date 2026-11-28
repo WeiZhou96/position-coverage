@@ -1,0 +1,286 @@
+path	lines	bytes	sha256_uncompressed	read_by	train_runs
+data/e3/eval_requests.jsonl.gz	27744	765245	ece068024640907d9996093c946a9bb779d428e601be9ded82cab1902140a6ee	dx_e3_analyze.py, dx_force_analyze.py, dx_ops_analyze.py, e3_analyze.py, e3_posthoc.py, fig_cells.py, fig_example.py, fig_slots.py, p1_analyze.py, p1_auroc.py, p1_posthoc.py, p2_analyze.py, p7_analyze.py	
+data/e3/teacher_qwen3vl_8b/teacher.jsonl.gz	17696	831749	5f73fbcb44f4ed48fcbdf888ab9f1ba35ddb2f4f2f8b23872b4307fc421586bc	s1_train.py (own-fact targets; --teacher-dir)	Dself23_s1,Dself23_s2,Dself23p_s1,Dself23p_s2,Dselfclevr_s1,Dselfclevr_s2
+data/e3/train_23.jsonl.gz	11600	480926	44a0e88cd75cb42fe0d1a733e319c8d32f4c176a06d86b53ddc6754e554591e7	s1_train.py (--items); p1_build.py (input)	A23_s1,A23_s2,A23_s3,Dself23_s1,Dself23_s2,Dself23p_s1,Dself23p_s2,gmA23_s1,gmA23_s2,gmA23_s3,ivA23_s1,ivA23_s2,ivA23_s3
+data/e3dx/eval_requests.jsonl.gz	18048	646160	6ff84e07f92bbddba63d71ddd44b29bb9df49461c9e92b1dec4ae89f86c8e903	dx_e3_analyze.py, fig_cells.py, fig_example.py	
+data/e3ops/eval_requests.jsonl.gz	9072	220236	58c29d1d49f6f9261f18b3367ebead8bcc58b827a6ed217347438e7ea19f0aef	dx_ops_analyze.py	
+data/p1/train_23q.jsonl.gz	11600	559268	18212299b8055776f7b241ccf3e045904350b6fa8ef47d5b19462e5588671310	s1_train.py (--items); written by p1_build.py	A23q_s1,A23q_s2
+data/p1/train_24.jsonl.gz	11600	552891	ee6e15829be1e683cc18fcd160eca5196707aafddc447212f1b68198ce98c70a	s1_train.py (--items); written by p1_build.py	A24_s1,A24_s2
+data/p1/train_3edge.jsonl.gz	11600	488631	90a2af7b5e046856a051708a979fb31c020aeaa61af40b4e9150bd5b13f6af30	s1_train.py (--items); written by p1_build.py	A3edge_s1,A3edge_s2,A3edge_s3,gmA3edge_s1,gmA3edge_s2,gmA3edge_s3,ivA3edge_s1,ivA3edge_s2,ivA3edge_s3
+data/p5e3/eval_requests.jsonl.gz	3024	97133	a6cef7409702b9d29f7416c7025461419d1d91d8dc966cc49c13850c7b043e46	p5_analyze.py	
+data/p5vhs/eval_requests.jsonl.gz	3980	199481	9980b563015b465c5a5fd14e020ed1cfabc28a594a5f0158672811214c581f7e	p5_analyze.py, p5b_posthoc.py	
+data/s1/eval_requests.jsonl.gz	55460	1403077	6c87b33148d6632d6e30591954245d5d457b2e4c6b577e660f80025e1641e7ba	e3_posthoc.py	
+data/s1/teacher_qwen3vl_8b/teacher.jsonl.gz	11900	662339	5003e61d5e8880bc239551fef22b6b6ac3f5aed251be942b6e518a13d94f9d40	s1_train.py (own-fact targets; default --teacher-dir)	C3_s1,C3_s2,Dself_s1,Dself_s2
+data/s1/train_items.jsonl.gz	11900	387924	e480e016b95540818d0f0bc424b9c85f830c7710cbb7e4b1ca399f166dbaf04b	s1_train.py (--items, default); p1_build.py (input)	A_s1,A_s2,A_s3,B_s1,B_s2,C3_s1,C3_s2,D_s1,D_s2,Dself_s1,Dself_s2,gmA_s1,gmA_s2,gmA_s3,ivA_s1,ivA_s2,ivA_s3
+data/sealed_e3/eval_requests.jsonl.gz	13872	383954	fb597a92c38b9b374d2c2df910b93e9b5c74c856ce253ff6bd923b09c8af849e	p4_analyze.py	
+data/sealed_image_ids.json		70581	0181d6f7b8e0c25db5c5c15f79770a56fe8b3f68b0705f66c196c2223fdbc304	p1_build.py (held-out images excluded from training)	
+outputs/s1/runs/A23_s1/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/A23_s1/eval_e3_gen.jsonl.gz	13728	201123	53c3c47f66ea74cc29afdd7dbfd214fae1e08d97f86f10ab6ae17e2ea5790633	dx_e3_analyze.py, dx_force_analyze.py, e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/A23_s1/eval_e3_logit.jsonl.gz	14016	519495	1d3f7fa89d6cf614d009bb56ee2bc8e3ad62fb47e442463555c99eaa111e57d5	dx_e3_analyze.py, dx_force_analyze.py, dx_ops_analyze.py, e3_analyze.py, e3_posthoc.py, fig_cells.py, fig_example.py, fig_slots.py, p1_analyze.py, p1_auroc.py, p1_posthoc.py, p2_analyze.py, p5_analyze.py, p7_analyze.py	
+outputs/s1/runs/A23_s1/eval_e3dx_logit.jsonl.gz	18048	599247	74a28527ad94a7ac54aa2c1f53cce577766c6c05e643ace8a790e42ab43237d9	dx_e3_analyze.py, fig_cells.py, fig_example.py	
+outputs/s1/runs/A23_s1/eval_e3force.jsonl.gz	14400	344958	88350d9605a275c1cdb61c4cb0c1f98234ddc5048d15efdf773c5a88037c77df	dx_force_analyze.py	
+outputs/s1/runs/A23_s1/eval_e3ops_gen.jsonl.gz	4536	68027	ef8b87b0cf8a4dbf11227e05571b0d26093af1504c28350eba25f22d2ff01687	dx_ops_analyze.py	
+outputs/s1/runs/A23_s1/eval_e3ops_logit.jsonl.gz	4536	168967	0ff1d60aa8850069a806f59bef383e9f31ab165f9c7ef9e1fd63ed34f4d81645	dx_ops_analyze.py	
+outputs/s1/runs/A23_s1/eval_p5vhs_logit.jsonl.gz	3980	146704	63f5c015bfd5756ada5ec898b0be02a9dd1251cac6e553ba6b0fd3f13531d735	p5_analyze.py, p5b_posthoc.py	
+outputs/s1/runs/A23_s1/eval_sealed_e3_logit.jsonl.gz	7008	259960	64fe4a39247af25e8018f3c7f5f4bda997a641cd4b83729c9b6c04db9e65265f	p4_analyze.py	
+outputs/s1/runs/A23_s1/train_log.jsonl.gz	74	2415	e40ccb0b353a5e9ce55f6a0f834924c2b42ee228055f3a149b187cdfb7f7b781	(training metadata; not read by the analyses)	
+outputs/s1/runs/A23_s1/train_meta.json		650	f5fa01823d0234231b2dbc5512167b1322b52c76dac0eeaf9ec52c6e9e66e727	(training metadata; not read by the analyses)	
+outputs/s1/runs/A23_s2/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/A23_s2/eval_e3_gen.jsonl.gz	13728	203152	afe88079983227ddb1c88de898167d6275a0c6217bba60843191b73198e2224a	e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/A23_s2/eval_e3_logit.jsonl.gz	14016	521760	f883463b1ff832c07ec08e5c6e821232e68118d65a5e90adbcefff657f70f45d	e3_analyze.py, e3_posthoc.py, fig_cells.py, fig_example.py, fig_slots.py, p1_analyze.py, p1_auroc.py, p1_posthoc.py, p2_analyze.py, p5_analyze.py, p7_analyze.py	
+outputs/s1/runs/A23_s2/eval_p5vhs_logit.jsonl.gz	3980	144760	9d2b384020e757f73fd25ecda76a241427a69cb245f7ead03dc4ab1cac238128	p5_analyze.py, p5b_posthoc.py	
+outputs/s1/runs/A23_s2/eval_sealed_e3_logit.jsonl.gz	7008	261413	8456516809e7888b2019de9524cdeecfdb28a1f6bed148f316aef4f83425801b	p4_analyze.py	
+outputs/s1/runs/A23_s2/train_log.jsonl.gz	74	2419	c738ed8ac646c514bd3b08cf524866caf5c8f394f4683047d5a62c119c2a2492	(training metadata; not read by the analyses)	
+outputs/s1/runs/A23_s2/train_meta.json		650	576ed3807a243e7a753a1a93051ad3450e9b0a9f0ee46bcc0d3c898707fcae0f	(training metadata; not read by the analyses)	
+outputs/s1/runs/A23_s3/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/A23_s3/eval_e3_logit.jsonl.gz	14016	516647	292e23048862b94b6ff3981f8a5e29eeea2b70197756f7d8d500ef08e53551c3	p7_analyze.py	
+outputs/s1/runs/A23_s3/train_log.jsonl.gz	74	2421	7c9a9dee8ff57d1394462b8a39381277bfe26cde03e512439b6622cf3e931668	(training metadata; not read by the analyses)	
+outputs/s1/runs/A23_s3/train_meta.json		649	bee3bc84edfdb973bf0c22b962a85b5597ad3c75c8dd41d66a1585d91a81dfd9	(training metadata; not read by the analyses)	
+outputs/s1/runs/A23q_s1/eval_e3_logit.jsonl.gz	14016	516685	6dc5a66c925fae93f18768c0a842ad11d2e82679a5b62a8db1f78167f9f69c05	fig_cells.py, fig_slots.py, p1_analyze.py, p1_auroc.py, p1_posthoc.py	
+outputs/s1/runs/A23q_s1/train_log.jsonl.gz	74	2441	93b4f1f3632943f0e4f96fddbf5a549b7d75aa08d9d85c57f3b77bd375b7f476	(training metadata; not read by the analyses)	
+outputs/s1/runs/A23q_s1/train_meta.json		651	0c74daac9472cf3f9778f024cac6137208d4d8e68e17d42cfd4213148f00b05f	(training metadata; not read by the analyses)	
+outputs/s1/runs/A23q_s2/eval_e3_logit.jsonl.gz	14016	519303	b9801bf1129ab63908e68880b6a267beb296185cd33caa36a4f1c753ef45c677	fig_cells.py, fig_slots.py, p1_analyze.py, p1_auroc.py, p1_posthoc.py	
+outputs/s1/runs/A23q_s2/train_log.jsonl.gz	74	2420	7bd21d575c95fed0e0e4857c3b08e9b2e5f2a2abe0bd4143ea3282cab738e8fe	(training metadata; not read by the analyses)	
+outputs/s1/runs/A23q_s2/train_meta.json		651	a9abf23bda7a9eb8691a5e17d6857c39ee30cd41b0005de542f69a7dff2e0b9d	(training metadata; not read by the analyses)	
+outputs/s1/runs/A24_s1/eval_e3_logit.jsonl.gz	14016	515786	56bdac1b63f8c2e6b1080169c5446f495d4eeb82968ea9999cfaef1cbfae9dcb	fig_cells.py, fig_slots.py, p1_analyze.py, p1_auroc.py, p1_posthoc.py	
+outputs/s1/runs/A24_s1/eval_sealed_e3_logit.jsonl.gz	7008	257607	88c3cb7b056297bf7b4bfe7230806f178aba85b94270e9a9f37dd6b990f90bce	p4_analyze.py	
+outputs/s1/runs/A24_s1/train_log.jsonl.gz	74	2426	bf2c3ffaa64e40130d4c1e74952327b65f9348d0645016869a01c7d7087fff36	(training metadata; not read by the analyses)	
+outputs/s1/runs/A24_s1/train_meta.json		650	7c2a437b21ab3052aee7b32e4ab0683abfab5ad3a869f8000335f3655e7ea857	(training metadata; not read by the analyses)	
+outputs/s1/runs/A24_s2/eval_e3_logit.jsonl.gz	14016	511549	edbdb07244f2eb7f49b39a27bdb4269164e37585095894eedd86f26f30735b7e	fig_cells.py, fig_slots.py, p1_analyze.py, p1_auroc.py, p1_posthoc.py	
+outputs/s1/runs/A24_s2/eval_sealed_e3_logit.jsonl.gz	7008	257308	9d5eb519b26679cec7e1ef335dda20c6f60d45a02ba62ae8e4f18f69a6ebe84e	p4_analyze.py	
+outputs/s1/runs/A24_s2/train_log.jsonl.gz	74	2412	0a961ce3ea2c8dbdf22089da31542a8a3ea810930c83b13882a334abb2f75f76	(training metadata; not read by the analyses)	
+outputs/s1/runs/A24_s2/train_meta.json		650	6e8c708e6f3879be980ac3dcaf29a727041499c73fa59871ddabe22ab6b77e7e	(training metadata; not read by the analyses)	
+outputs/s1/runs/A3edge_s1/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/A3edge_s1/eval_e3_logit.jsonl.gz	14016	516441	71a74c5b2eb561331ac737b2cb12e7d93a32d440abdfe856b36dc84fedcdee99	fig_cells.py, fig_slots.py, p1_analyze.py, p1_auroc.py, p1_posthoc.py, p7_analyze.py	
+outputs/s1/runs/A3edge_s1/eval_sealed_e3_logit.jsonl.gz	7008	258689	71ef07e7dae1681678159c5e08062a4697fafdb6f43990f4f133227c05794c4d	p4_analyze.py	
+outputs/s1/runs/A3edge_s1/train_log.jsonl.gz	74	2431	43be7105b860ca171f9cdcffac05be9ebe9d5c57a74f11626814fa8be350ac94	(training metadata; not read by the analyses)	
+outputs/s1/runs/A3edge_s1/train_meta.json		656	e364520546d8b86d1a1316073ce5071d0d2711b872e46b3bfdce45a2b8abc975	(training metadata; not read by the analyses)	
+outputs/s1/runs/A3edge_s2/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/A3edge_s2/eval_e3_logit.jsonl.gz	14016	522117	153ff3c6c98086bdeb4264fbfc20a28324e5af410641435e831d77fe03179cc1	fig_cells.py, fig_slots.py, p1_analyze.py, p1_auroc.py, p1_posthoc.py, p7_analyze.py	
+outputs/s1/runs/A3edge_s2/eval_sealed_e3_logit.jsonl.gz	7008	261754	ca57dee2807d41d2aabae4e8e0dc80136d17229ae611a12f6a8ba6a6ba471684	p4_analyze.py	
+outputs/s1/runs/A3edge_s2/train_log.jsonl.gz	74	2414	d2a000e6a80bb35a1e7f3dd3a7acd6aef499160b439ecfeb944b6e1729d14fb2	(training metadata; not read by the analyses)	
+outputs/s1/runs/A3edge_s2/train_meta.json		656	77f1ba15692133b8ab7f014ee5f214380005d5174a45d3d2d5f3f770170de5d2	(training metadata; not read by the analyses)	
+outputs/s1/runs/A3edge_s3/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/A3edge_s3/eval_e3_logit.jsonl.gz	14016	516748	8a38191783e0bea552b135fc9f7fc9a04ddbe5b589ee0bb649209d736826d551	p7_analyze.py	
+outputs/s1/runs/A3edge_s3/train_log.jsonl.gz	74	2445	58674dfe6aea345c93b8d5fdbfa51fd2cee188a97ed1d9bcfdbafda576f505dd	(training metadata; not read by the analyses)	
+outputs/s1/runs/A3edge_s3/train_meta.json		656	0c77742abcdbb12df95dc100e9a77eb52508667f52584c6df6ce6af8c3e56620	(training metadata; not read by the analyses)	
+outputs/s1/runs/A_s1/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/A_s1/eval_e3_gen.jsonl.gz	13728	201875	e5558493ec8db08e3d522952dadedefca58db9e3fdb0c61cde1489babf78552a	dx_e3_analyze.py, e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/A_s1/eval_e3_logit.jsonl.gz	14016	517585	cea990c98de39e93567b02f98612eab530df9d03ec620374b2ab3616ab4ee25b	dx_e3_analyze.py, dx_ops_analyze.py, e3_analyze.py, e3_posthoc.py, fig_cells.py, fig_example.py, fig_slots.py, p1_analyze.py, p1_auroc.py, p1_posthoc.py, p2_analyze.py, p5_analyze.py, p7_analyze.py	
+outputs/s1/runs/A_s1/eval_e3dx_logit.jsonl.gz	18048	603150	5fc6f934ee781f6f5ffc6d4420455957eca241017171a7d15c09b0db44d17ad3	dx_e3_analyze.py, fig_cells.py, fig_example.py	
+outputs/s1/runs/A_s1/eval_e3ops_gen.jsonl.gz	4536	68374	7bd27d93bd31236d3134d2c63119bf678d71e96afe61995d8039f66c46d3e8d0	dx_ops_analyze.py	
+outputs/s1/runs/A_s1/eval_e3ops_logit.jsonl.gz	4536	169869	adef852496688036be84894840e87c6a194a258f4d2a7ffef291cdd62f03727f	dx_ops_analyze.py	
+outputs/s1/runs/A_s1/eval_logit.jsonl.gz	33760	1238679	cc7d5a4ea9a0347f08d13d8957e23f6c6f35866b9b641712d6676a77eb204e14	e3_posthoc.py	
+outputs/s1/runs/A_s1/eval_p5vhs_logit.jsonl.gz	3980	146336	33a04c413f37ee91a4ac03fc13877309e4da50475193318dda0c1136c05fe7b0	p5_analyze.py, p5b_posthoc.py	
+outputs/s1/runs/A_s1/eval_sealed_e3_logit.jsonl.gz	7008	259837	03f60ff4a81deed68845325f9cfb92aeaa140ac850d19c2075fd2117fb4ff130	p4_analyze.py	
+outputs/s1/runs/A_s1/train_log.jsonl.gz	74	2405	f87164b7041f007e7403d7415ad3dcbe54b2057a17c6faa8027d69b2a255c6ee	(training metadata; not read by the analyses)	
+outputs/s1/runs/A_s1/train_meta.json		546	5d31e2bbfd4165166a015311f4e5da6419c7d28191a37a009f3dc571d89b6565	(training metadata; not read by the analyses)	
+outputs/s1/runs/A_s2/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/A_s2/eval_e3_gen.jsonl.gz	13728	201023	96cca3feeaf70da49ac9230313ea8e99c3c0663596306134b75babfb64c9cae3	e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/A_s2/eval_e3_logit.jsonl.gz	14016	522059	95e7fed1e70504dd42961be9e62161a391c785b2f354a40f3d0108b55735386e	e3_analyze.py, e3_posthoc.py, fig_cells.py, fig_example.py, fig_slots.py, p1_analyze.py, p1_auroc.py, p1_posthoc.py, p2_analyze.py, p5_analyze.py, p7_analyze.py	
+outputs/s1/runs/A_s2/eval_logit.jsonl.gz	33760	1250449	894887ac11d8276e53f5d9060404e11dabd35baa01755b7964cce1e6052d1cce	e3_posthoc.py	
+outputs/s1/runs/A_s2/eval_p5vhs_logit.jsonl.gz	3980	143333	17f1f9d2d3ff15680c9fa9be99390c36d476494a79fa9ce7000b0539848add53	p5_analyze.py, p5b_posthoc.py	
+outputs/s1/runs/A_s2/eval_sealed_e3_logit.jsonl.gz	7008	262213	fe004e28c60fd2835a20227bb9906e69a045e319eeddd46184953af200c7647e	p4_analyze.py	
+outputs/s1/runs/A_s2/train_log.jsonl.gz	74	2419	bfaf1597540f726195a80ad5e036fa3aaec6ccbe0e46c7e0f8443d70eb2d6260	(training metadata; not read by the analyses)	
+outputs/s1/runs/A_s2/train_meta.json		546	8fa533f70ac53833af5226bf8273f14a63d4bba2cc4a6b809308552d16806d86	(training metadata; not read by the analyses)	
+outputs/s1/runs/A_s3/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/A_s3/eval_e3_logit.jsonl.gz	14016	520146	31723f8fee5eddafd80ed194408d8a86e864bb7d9a1162feacc4eb04bc136130	p7_analyze.py	
+outputs/s1/runs/A_s3/train_log.jsonl.gz	74	2419	2957891a52bee61895e55ebe1fe973873a5bacc52a7cb5080d5349ce3fee98dc	(training metadata; not read by the analyses)	
+outputs/s1/runs/A_s3/train_meta.json		650	0e7e66e2747d3127ae8fc8278c68139ebd540e6009c3962776e0fd9fdf59074c	(training metadata; not read by the analyses)	
+outputs/s1/runs/Aall_s1/eval_e3_gen.jsonl.gz	13728	202386	4b3b82106ac1161dba6a542594c427e35b6165f84414e042050d9b4e7e9824ed	e3_analyze.py	
+outputs/s1/runs/Aall_s1/eval_e3_logit.jsonl.gz	14016	514798	31c19ddf46070fb18f2c688a9c3e9cae9c1ce66255b0a47c24b5d84b8a999016	dx_ops_analyze.py, e3_analyze.py	
+outputs/s1/runs/Aall_s1/eval_e3ops_logit.jsonl.gz	4536	169168	a98c9e14936cc19de48a1ad9c5e8d7219fa7dce2a8fd3105a165a793398d6de8	dx_ops_analyze.py	
+outputs/s1/runs/Aall_s1/train_log.jsonl.gz	74	2412	c052ae382bd8d94a6345be443c0739265aa161ffe7b71652f6f5dbf0d4eff2a2	(training metadata; not read by the analyses)	
+outputs/s1/runs/Aall_s1/train_meta.json		651	8b4a15101b0c83222f4132fe6f8b57d25b47b5634e800c9e63373acbd5ecd650	(training metadata; not read by the analyses)	
+outputs/s1/runs/Aall_s2/eval_e3_gen.jsonl.gz	13728	202763	31fee53c03701139fb3bdea6b77d8e4f159fc665d237ff5ab602e07be9906094	e3_analyze.py	
+outputs/s1/runs/Aall_s2/eval_e3_logit.jsonl.gz	14016	518472	be07a023d04d164859e16c4bbdcb5ba5d24448a274617070792af72fad6387c2	e3_analyze.py	
+outputs/s1/runs/Aall_s2/train_log.jsonl.gz	74	2444	dcd2a7f90c2536db85b55e7a32dbdcefac3b1da063b75fa90d78e1e5d8b070c8	(training metadata; not read by the analyses)	
+outputs/s1/runs/Aall_s2/train_meta.json		651	f17dc28b41f2d7fe39186c2bb56c2bf234c57c9e9e4d2e9a2066b6c392c80483	(training metadata; not read by the analyses)	
+outputs/s1/runs/Aclevr_s1/eval_e3_gen.jsonl.gz	13728	209547	c430c59b3fa726c72c84f2aa322fc8831bb807a783a8265ab600aa03dfb450fc	e3_analyze.py	
+outputs/s1/runs/Aclevr_s1/eval_e3_logit.jsonl.gz	14016	512965	358f777753750b9dff2c8dd6eb607c9577be642c63ec5dcccd0f2aeb0c96b462	e3_analyze.py	
+outputs/s1/runs/Aclevr_s1/eval_logit.jsonl.gz	33760	1209368	a5591b2bd2f90327fc0d399e274d054a21ea6b34903bece4e4b5fd02d22b5b59	e3_posthoc.py	
+outputs/s1/runs/Aclevr_s1/train_log.jsonl.gz	74	2369	6ca14fac0ddafd786e56ce45b0bc78bf667fc7e981367bb0e020612111385f03	(training metadata; not read by the analyses)	
+outputs/s1/runs/Aclevr_s1/train_meta.json		655	fd09e9392a2f96bfd5a47c84092b359bd0e740dc438a857eb0aa6e636bb73c19	(training metadata; not read by the analyses)	
+outputs/s1/runs/Aclevr_s2/eval_e3_gen.jsonl.gz	13728	206901	f71b22c3cadccde1678ac058f165108da41f0ec27a279483d331dac9d60bb8c4	e3_analyze.py	
+outputs/s1/runs/Aclevr_s2/eval_e3_logit.jsonl.gz	14016	502604	5cb24c999c749d5eb18af7b92092a3905e8126b9dd1c111511bfa0fd9b0623ab	e3_analyze.py	
+outputs/s1/runs/Aclevr_s2/eval_logit.jsonl.gz	33760	1201738	801302c7b3fd05df242ead088d04be8cf534bc9e4933134d33d3fd9c83066b42	e3_posthoc.py	
+outputs/s1/runs/Aclevr_s2/train_log.jsonl.gz	74	2378	8f1685c0744ceddcd57371ed1d24ef70b11100a68e62e33ac878226c3d20793f	(training metadata; not read by the analyses)	
+outputs/s1/runs/Aclevr_s2/train_meta.json		655	5019e54cc7224643e6e955651ec810328783b8484c27c70cef5dee3ad21948a0	(training metadata; not read by the analyses)	
+outputs/s1/runs/B_s1/eval_e3_gen.jsonl.gz	13728	201964	11e7152b8577f2bbe57efb4244b3101d3a2416c6f9ace18c7dd109c5d5b82afe	e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/B_s1/eval_e3_logit.jsonl.gz	14016	519536	7768e796893515771c3583032702694af5d872fd78191774a6561ca3f4d804bf	e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/B_s1/train_log.jsonl.gz	74	3057	69dc1a4478aac02c15c49c63ab3a1198a460eb285219297c5c3cc7c109c2ce1f	(training metadata; not read by the analyses)	
+outputs/s1/runs/B_s1/train_meta.json		547	9af580a7005f2aee87414c11fc8c9a1ac3474ecf91454228a426c3056da4a703	(training metadata; not read by the analyses)	
+outputs/s1/runs/B_s2/eval_e3_gen.jsonl.gz	13728	202761	765e360a7f839976cdb2345c9707e50c9508c3909826b40f74b93ec7916dc66e	e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/B_s2/eval_e3_logit.jsonl.gz	14016	520912	2ade60a50a6fa40182b80c00d39b28918d3ea5b2f8c64e93d1073e9891dee5a4	e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/B_s2/train_log.jsonl.gz	74	3063	86518a6f770dd80a849e51097280cef5eb008d3fd865f496f5f452931f304167	(training metadata; not read by the analyses)	
+outputs/s1/runs/B_s2/train_meta.json		547	338d72fa98458f03ce1870943f613c1e8cc10c4a33d421e2a69c4efa99b535f4	(training metadata; not read by the analyses)	
+outputs/s1/runs/C3_s1/eval_e3_gen.jsonl.gz	13728	233898	a34892994b6287e6ed3c1190070c149ed33c48058c84d533d152dfd160920ed5	e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/C3_s1/eval_e3_logit.jsonl.gz	14016	519625	22a16d574de1c9b9c4f6b26d865e96045017f11b2ff5425ef56f1e5129a84d00	e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/C3_s1/train_log.jsonl.gz	74	2719	30e81615a66b2e7f98c1ad5927ee6b4b8fc24f42a9ff08b6963e9f976fa06480	(training metadata; not read by the analyses)	
+outputs/s1/runs/C3_s1/train_meta.json		547	1857d54364a7d148054e43f8ba3b3938e35fcaa231b18cb22edfe341882587f9	(training metadata; not read by the analyses)	
+outputs/s1/runs/C3_s2/eval_e3_gen.jsonl.gz	13728	256762	0ec32cb39a920186d126bf91ba087fd6bd4c635718a452b21a91a25233d1bda6	e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/C3_s2/eval_e3_logit.jsonl.gz	14016	517140	6a5194f69226445738396aad95943c9c6adeaa6dcbe7f3e252be33101db41514	e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/C3_s2/train_log.jsonl.gz	74	2706	cbeff500d9a8ecb25162ba158137dc83f0ffd1abc05f572d9007e17b02011104	(training metadata; not read by the analyses)	
+outputs/s1/runs/C3_s2/train_meta.json		547	a1a8391d9715593340546b943df1b7b27456113fd5a9a16962c21c8419412605	(training metadata; not read by the analyses)	
+outputs/s1/runs/D_s1/eval_e3_gen.jsonl.gz	13728	227463	73ecd3d151a59e30d4f6d71a4491e36bd60c9915ac92dd646869fda22371c32a	dx_e3_analyze.py, dx_force_analyze.py, e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/D_s1/eval_e3_logit.jsonl.gz	14016	484988	efd1884888bd0ff0b5b48c556811fa77a37ba22959a216be685de23ccb32affe	dx_e3_analyze.py, dx_force_analyze.py, dx_ops_analyze.py, e3_analyze.py, e3_posthoc.py, fig_cells.py	
+outputs/s1/runs/D_s1/eval_e3dx_logit.jsonl.gz	18048	566058	404b8f55750618590a5a67ef5b461aac3edd46f06153b674e466f2c55dea4817	dx_e3_analyze.py, fig_cells.py	
+outputs/s1/runs/D_s1/eval_e3force.jsonl.gz	14400	303556	4404fd5b0808a4b174c89ddebe9a291f31cbf99ea7197c98184f74c47a373657	dx_force_analyze.py	
+outputs/s1/runs/D_s1/eval_e3ops_gen.jsonl.gz	4536	74657	091950ed090b0f478f8e3b686c504b69c4a7ce0493595662ad72faae786f52c3	dx_ops_analyze.py	
+outputs/s1/runs/D_s1/eval_e3ops_logit.jsonl.gz	4536	162911	86bf5e7e744fa97cbbcb788dd2e8f7a17e2dd69546145d226e849ce23e6c455d	dx_ops_analyze.py	
+outputs/s1/runs/D_s1/train_log.jsonl.gz	74	2364	726a45f2eb0940d46e73db88ba69da1719014b2b334886fa12481ac591c5243d	(training metadata; not read by the analyses)	
+outputs/s1/runs/D_s1/train_meta.json		546	139fb5804d0e2c14f44c0cbcd161490a2a9c5231c9f4ecca62281eea3791d575	(training metadata; not read by the analyses)	
+outputs/s1/runs/D_s2/eval_e3_gen.jsonl.gz	13728	227692	71e6042a0030da7c06c879f1ceb95ec04ea6595c3430723308ce812e90530e82	e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/D_s2/eval_e3_logit.jsonl.gz	14016	499842	a04ce3d24f028bc0f7e298103ac421b04417c492369b139b37eacecfa2b06c0b	e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/D_s2/train_log.jsonl.gz	74	2373	154049ef6e58e0c218eb8b26f9343d09ce83572ab5a289a498cca04991732bcc	(training metadata; not read by the analyses)	
+outputs/s1/runs/D_s2/train_meta.json		547	71eba26bb04e599d0bba611b22ea0f66fbc8dccb11b972f40d46cf9da5f2eec9	(training metadata; not read by the analyses)	
+outputs/s1/runs/Dself23_s1/eval_e3_gen.jsonl.gz	13728	227194	c7a736c88f80936f184986c1b753db204d9772e2a8e74dd2a6148d3f3e5da504	e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/Dself23_s1/eval_e3_logit.jsonl.gz	14016	506599	c39ed711b236d035fc3171cbc5cddaf9ec25f69b13cabc43bbc707aaea3f4a98	e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/Dself23_s1/train_log.jsonl.gz	74	2416	2ef6cf99b0a128171e9c7073c3f0f73bd9835734f58fd3450c792c54c6568832	(training metadata; not read by the analyses)	
+outputs/s1/runs/Dself23_s1/train_meta.json		682	f8affa3d47f046ca023d3abcd8aefc4074915e59f2f77f57aa05ee1b05fcc75f	(training metadata; not read by the analyses)	
+outputs/s1/runs/Dself23_s2/eval_e3_gen.jsonl.gz	13728	227151	f7c0ad122bc9d87db1ae878f5290aa456f78e0d72b2d25463e8b83ea2924c497	e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/Dself23_s2/eval_e3_logit.jsonl.gz	14016	508957	f6b6d435af4bd6682c12718cc947611ae9eb849e059ac5c4e07fbf48e7602ee9	e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/Dself23_s2/train_log.jsonl.gz	74	2393	7d1cfe3a6fbe7cb58872a4200353579ffd587c94f1f923ccd47c447ea62e38ea	(training metadata; not read by the analyses)	
+outputs/s1/runs/Dself23_s2/train_meta.json		682	a467f81d525f6c88b5e7bc8c4b0d8b417406fddf477bbcbd4ebbb0909a9006b5	(training metadata; not read by the analyses)	
+outputs/s1/runs/Dself23p_s1/eval_e3_gen.jsonl.gz	13728	227239	50ca67879427d5f413a0e121e9294a96c438d337fb623d36c9a838363087c100	dx_e3_analyze.py, dx_force_analyze.py, e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/Dself23p_s1/eval_e3_logit.jsonl.gz	14016	494942	6ec49570196d10bf02266b821450739ca82d2fb9d7f08aaa58bd0b0e476dad15	dx_e3_analyze.py, dx_force_analyze.py, dx_ops_analyze.py, e3_analyze.py, e3_posthoc.py, fig_cells.py	
+outputs/s1/runs/Dself23p_s1/eval_e3dx_logit.jsonl.gz	18048	531473	9c1c6e06cfacbea932c50b9bc5d7869aa9d9593fd8f0f8690bb93ad8f351405a	dx_e3_analyze.py, fig_cells.py	
+outputs/s1/runs/Dself23p_s1/eval_e3force.jsonl.gz	14400	302460	9a3371319ae71e9f87ce62ad983ff272d2d6e2a564a10692e03bf82c8bbcebfc	dx_force_analyze.py	
+outputs/s1/runs/Dself23p_s1/eval_e3ops_gen.jsonl.gz	4536	74709	33af321d7919e03c47fb7e2c5eca108fcb527718637e7336014a1418faf68b89	dx_ops_analyze.py	
+outputs/s1/runs/Dself23p_s1/eval_e3ops_logit.jsonl.gz	4536	165481	ebf1c771cbdf7a8283e47571e0bb8cd1310a7adce1d0cb6f767915435b3150e1	dx_ops_analyze.py	
+outputs/s1/runs/Dself23p_s1/train_log.jsonl.gz	74	2376	8716257d958070e4ab932b45bd625cc0a1a21f2d786d02b97b200aa44cca322d	(training metadata; not read by the analyses)	
+outputs/s1/runs/Dself23p_s1/train_meta.json		682	f05dac02abbed628e148002fcd3acb52a7f5c0610560fcc011d6a1d3ff368080	(training metadata; not read by the analyses)	
+outputs/s1/runs/Dself23p_s2/eval_e3_gen.jsonl.gz	13728	227045	e86ad361259e6def06cb23fefe5c0b7b370c28baf1a0b5007ca82d3520ecb4dc	e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/Dself23p_s2/eval_e3_logit.jsonl.gz	14016	506338	e20be39fe090e29017725f866c4b6bed66e91899ac12a5035b857dbddfe33b3d	e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/Dself23p_s2/train_log.jsonl.gz	74	2381	4ae40eba340bae6bf002d06fe8f993c4f3f0d342855ac62da81a8ad5ca70f22a	(training metadata; not read by the analyses)	
+outputs/s1/runs/Dself23p_s2/train_meta.json		682	3c6e1499a87d89b21edb0623ddd2fe99b961e4a3c0ab9b2528a059f798148897	(training metadata; not read by the analyses)	
+outputs/s1/runs/Dself_s1/eval_e3_gen.jsonl.gz	13728	227617	805e0265d7076079a6ed8c075e8e1860826c13c788b9b08585012b0050120093	dx_e3_analyze.py, dx_force_analyze.py, e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/Dself_s1/eval_e3_logit.jsonl.gz	14016	506692	879cd9fe2a8da4b04ee2a65d99d25b5813ff590d016c12bc196ff6e14def80a3	dx_e3_analyze.py, dx_force_analyze.py, dx_ops_analyze.py, e3_analyze.py, e3_posthoc.py, fig_cells.py	
+outputs/s1/runs/Dself_s1/eval_e3dx_logit.jsonl.gz	18048	586033	588ea21987026c89f1760bc79b600ed16991397f536ab256dd29d1758e3284ce	dx_e3_analyze.py, fig_cells.py	
+outputs/s1/runs/Dself_s1/eval_e3force.jsonl.gz	14400	334018	5ff9658297a8097d85948e0a145c7e50025db06459fb56b61728d09424c55afd	dx_force_analyze.py	
+outputs/s1/runs/Dself_s1/eval_e3ops_gen.jsonl.gz	4536	74764	fc48874d054fec1209606845c67901bf65774ef55d8c5cd6cfa8e9cb6241f98b	dx_ops_analyze.py	
+outputs/s1/runs/Dself_s1/eval_e3ops_logit.jsonl.gz	4536	164706	daffe49e2e0646ec3b8b163edeac604d07cecfe282d824d5eca57c9a15e09b66	dx_ops_analyze.py	
+outputs/s1/runs/Dself_s1/eval_gen.jsonl.gz	21700	330543	3d2f40cefac1acd3ba01b6ec0add7f8df58894d1de5670bc94310614ff9be80b	e3_posthoc.py	
+outputs/s1/runs/Dself_s1/train_log.jsonl.gz	74	2413	ca867eb4551e62fde73c07e588edcc52dab18ec3b5eb832818b1b1ad7011691e	(training metadata; not read by the analyses)	
+outputs/s1/runs/Dself_s1/train_meta.json		550	445477663df6150436212ffc98fa75ef2ad5ff102e77382bf8a83265a03c23a5	(training metadata; not read by the analyses)	
+outputs/s1/runs/Dself_s2/eval_e3_gen.jsonl.gz	13728	227675	a268dbaee8726a80188e66d0054f42d4b9741397e96e4c2dc522d03035f21480	e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/Dself_s2/eval_e3_logit.jsonl.gz	14016	508551	e16161d466e0adb915905a2c17b10fbe097d2cdde4a40fdc806e449a6a15153c	e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/Dself_s2/eval_gen.jsonl.gz	21700	331736	963ba28d44d41122e442b7b11817d4966df71531c325a223350ca21cce9ef518	e3_posthoc.py	
+outputs/s1/runs/Dself_s2/train_log.jsonl.gz	74	2394	5f8f6091a7ab87bd7c78184c9eb36f1b7422ce839249da1ab9b9c20731b96015	(training metadata; not read by the analyses)	
+outputs/s1/runs/Dself_s2/train_meta.json		550	3ea983b0d4fb1da2b1dd38c75d4f32004b9c5a8411e1818a12b31dc270f5b5a1	(training metadata; not read by the analyses)	
+outputs/s1/runs/Dselfclevr_s1/eval_e3_gen.jsonl.gz	13728	227299	1c7403c0dd41e4becfb983afb252fb43e47974189becb99d052330abb4618b1f	e3_analyze.py	
+outputs/s1/runs/Dselfclevr_s1/eval_e3_logit.jsonl.gz	14016	505778	35d84913e2af839a5e15a0a248394964c75097f2f5836fc2b4ac0a410c5f77b1	e3_analyze.py	
+outputs/s1/runs/Dselfclevr_s1/eval_gen.jsonl.gz	21700	330142	12d9039354dc5b6c61b1a175fc1ac0bdfa9a34ad8f8a6542becf86bff396ccdb	e3_posthoc.py	
+outputs/s1/runs/Dselfclevr_s1/train_log.jsonl.gz	74	2365	457c5b1fcaed3c931ff33c73fcb0d92c448dad56f3fb1813c0eb9511d2adcdb9	(training metadata; not read by the analyses)	
+outputs/s1/runs/Dselfclevr_s1/train_meta.json		687	3b48baeb51e377725c9e16f8fe4bc34abf07dd58c7b675ebe849208a1232a62e	(training metadata; not read by the analyses)	
+outputs/s1/runs/Dselfclevr_s2/eval_e3_gen.jsonl.gz	13728	227874	43f662e4736745b56903b2675b0f5c622e90c4118b21180c3e6396f2edd42024	e3_analyze.py	
+outputs/s1/runs/Dselfclevr_s2/eval_e3_logit.jsonl.gz	14016	506327	f6af7c7d5b07375b8b017fc63b2dc2dcf7649dc814926595656eb171e3af2bf8	e3_analyze.py	
+outputs/s1/runs/Dselfclevr_s2/eval_gen.jsonl.gz	21700	330712	4b25daf2da1c5ec9be9b5e30658b70f2b6f44c07aaf0f51cf4185173ae6c1af3	e3_posthoc.py	
+outputs/s1/runs/Dselfclevr_s2/train_log.jsonl.gz	74	2373	de4d87e385bf39bb22c87388d6d578264d4e19219d3ec5472889ca5548e6a8d3	(training metadata; not read by the analyses)	
+outputs/s1/runs/Dselfclevr_s2/train_meta.json		687	837f5bb0493f38883100080d67a887f1e872873571b4774baa6788bf948cee12	(training metadata; not read by the analyses)	
+outputs/s1/runs/L_gemma27/eval_p5e3_logit.jsonl.gz	3024	63694	5429b260a12b095be78033a88281f485e0a61fa9d58f7fe634f6a1aa5ef8eb61	p5_analyze.py	
+outputs/s1/runs/L_mistral24/eval_p5e3_logit.jsonl.gz	3024	110387	53d8ce0f08b17768a1cb35695d9a2b17c1eb209461e685f6b9219519f718ff07	p5_analyze.py	
+outputs/s1/runs/L_qwen32/eval_p5e3_logit.jsonl.gz	3024	90647	fb5382e193b372cb4e18d3753fab4bdfb19db8fa47a089d5cfdea6cc8f8eb73a	p5_analyze.py	
+outputs/s1/runs/base/eval_e3_gen.jsonl.gz	13728	447278	7a22353c34d3ccfec2663893210ad6f576bacf8f7d035aefa7365d5ecb1c626c	dx_e3_analyze.py, dx_force_analyze.py, e3_analyze.py, e3_posthoc.py	
+outputs/s1/runs/base/eval_e3_logit.jsonl.gz	14016	283265	15a9d76bc3418ce40b3802893949b7c2d47054791f74026db8b7f65a91105d37	dx_e3_analyze.py, dx_force_analyze.py, dx_ops_analyze.py, e3_analyze.py, e3_posthoc.py, fig_cells.py, fig_example.py, fig_slots.py, p1_analyze.py, p1_auroc.py, p2_analyze.py, p5_analyze.py	
+outputs/s1/runs/base/eval_e3dx_logit.jsonl.gz	18048	339047	14031fd5e32b0e352bdb9633b6b7c2aff7ab2583cbe9f11007a19d3d0bce9281	dx_e3_analyze.py, fig_cells.py, fig_example.py	
+outputs/s1/runs/base/eval_e3force.jsonl.gz	14352	297927	59b574dcf62eacd556caa9d07f427aac40a1bddce7463af42b8edf195ccda64f	dx_force_analyze.py	
+outputs/s1/runs/base/eval_e3ops_gen.jsonl.gz	4536	142417	40cde5f84e1aba8006195fe938e2bfb0670e2a8e90b3755501294798e62fa318	dx_ops_analyze.py	
+outputs/s1/runs/base/eval_e3ops_logit.jsonl.gz	4536	95132	53b567ace9177c3f38359ca516c2e705a67913d7d196a663dd6a4b1b2af574cd	dx_ops_analyze.py	
+outputs/s1/runs/base/eval_p5vhs_logit.jsonl.gz	3980	107511	e874b904f8c7c3c065fc4f8d681eed4db134425316d4ec4dcd160148406a0b20	p5_analyze.py, p5b_posthoc.py	
+outputs/s1/runs/base/eval_sealed_e3_logit.jsonl.gz	7008	144475	2cec5c929deefdbcaf4c7f9d78ae66b8909bfe9c61ab3493f9aec6de88eef115	p4_analyze.py	
+outputs/s1/runs/gmA23_s1/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/gmA23_s1/eval_e3_logit.jsonl.gz	14016	518537	639315119a71acae7881bf9afd66dca82c87846fe783d77e40b4191e73a2a9d1	fig_cells.py, fig_slots.py, p2_analyze.py, p5_analyze.py, p7_analyze.py	
+outputs/s1/runs/gmA23_s1/eval_p5vhs_logit.jsonl.gz	3980	147798	171c52be5903470fe25b6abf9e543ab961893e054c1875a44aa61455f31a8fdd	p5_analyze.py, p5b_posthoc.py	
+outputs/s1/runs/gmA23_s1/eval_sealed_e3_logit.jsonl.gz	7008	258848	57bb77268556d2e3f363796359ab9d8fe14d82cdb9cd5dca39dc4a27d671aac3	p4_analyze.py	
+outputs/s1/runs/gmA23_s1/train_log.jsonl.gz	74	2452	f4ebc356055a7c25d4c236fc0861d857dc1eb0dfa0ddacba43e14631ebafbf85	(training metadata; not read by the analyses)	
+outputs/s1/runs/gmA23_s1/train_meta.json		652	670d7d401160a10a392a72fd6be79b6f2a57125c7504fa24b16ef21da4e76168	(training metadata; not read by the analyses)	
+outputs/s1/runs/gmA23_s2/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/gmA23_s2/eval_e3_logit.jsonl.gz	14016	510729	3d9ad8f57f0867ffb13ac411c81ccf9b3e27dc60a1f040ac1fbea4c1a79216ca	fig_cells.py, fig_slots.py, p2_analyze.py, p5_analyze.py, p7_analyze.py	
+outputs/s1/runs/gmA23_s2/eval_p5vhs_logit.jsonl.gz	3980	148313	1b1624e3fc8ced0ba967822d8632ea22564ac41777ddd19106e3a300b0a1324e	p5_analyze.py, p5b_posthoc.py	
+outputs/s1/runs/gmA23_s2/eval_sealed_e3_logit.jsonl.gz	7008	255079	288f1bffcf61c21fd9f95d6501f4461c10623c9183bde2a66a526476bc2d04a8	p4_analyze.py	
+outputs/s1/runs/gmA23_s2/train_log.jsonl.gz	74	2438	2b868e005ca2799fcddaf3f6b1a998a0b03860d538117accaf9cd28bd7851466	(training metadata; not read by the analyses)	
+outputs/s1/runs/gmA23_s2/train_meta.json		652	258aac2c15e3f8e197b269bfbcd1b74b61e0172f06014b84d69c2d5e8d0ebdbb	(training metadata; not read by the analyses)	
+outputs/s1/runs/gmA23_s3/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/gmA23_s3/eval_e3_logit.jsonl.gz	14016	513928	da6fc2a5394f93eb5453dd17345a5b375f714ca995738341418774c590ab1acb	p7_analyze.py	
+outputs/s1/runs/gmA23_s3/train_log.jsonl.gz	74	2441	9a58af606ede4078896716b2eb5e6ece1815256441c11e80c47363fa4290605e	(training metadata; not read by the analyses)	
+outputs/s1/runs/gmA23_s3/train_meta.json		652	3f98b280b9a09baa8364577f2a9bc7476a04972656af1a6cc261aa304b15d253	(training metadata; not read by the analyses)	
+outputs/s1/runs/gmA3edge_s1/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/gmA3edge_s1/eval_e3_logit.jsonl.gz	14016	513536	b5eec75a10ca455e7600d9b135a1f7904e259e097825e48a48edbf7ec6f72427	p7_analyze.py	
+outputs/s1/runs/gmA3edge_s1/train_log.jsonl.gz	74	2439	8cf763b113d55c2e7d8c587e73ee9b88759677c70fc21a48fa77ba0bfa7d77f7	(training metadata; not read by the analyses)	
+outputs/s1/runs/gmA3edge_s1/train_meta.json		658	b698252d6a98fce988f892db78b7e65af790be58ae8ec137a71fe9d8cbac9ed0	(training metadata; not read by the analyses)	
+outputs/s1/runs/gmA3edge_s2/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/gmA3edge_s2/eval_e3_logit.jsonl.gz	14016	510875	698b717898c8347fb53aab59d999e16b4292beccb452ea38e87f30f105611c4b	p7_analyze.py	
+outputs/s1/runs/gmA3edge_s2/train_log.jsonl.gz	74	2439	c8713209a498cfce6549ddddfab7a4b1c2e2c5350343460f9c904020df093402	(training metadata; not read by the analyses)	
+outputs/s1/runs/gmA3edge_s2/train_meta.json		658	8c408cb5bc6858b1acd8b95624f4df2ce5c35a9aa4d59c28745104aee528a31d	(training metadata; not read by the analyses)	
+outputs/s1/runs/gmA3edge_s3/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/gmA3edge_s3/eval_e3_logit.jsonl.gz	14016	512417	9ff858c73eee7d4dfe0a578db8450fa3d458b5eebad0a5af9920062d8c3eb691	p7_analyze.py	
+outputs/s1/runs/gmA3edge_s3/train_log.jsonl.gz	74	2449	7fa7ddc254e6902945558b252c329d42fe50bd37a85fea957bfba396a4e23ecc	(training metadata; not read by the analyses)	
+outputs/s1/runs/gmA3edge_s3/train_meta.json		658	7e6ccde9eb3b8627e03b84f09ccba78f6b8db251b3fb7c0815384b13b27ddde4	(training metadata; not read by the analyses)	
+outputs/s1/runs/gmA_s1/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/gmA_s1/eval_e3_logit.jsonl.gz	14016	515739	9ee88d0200ab7f956977475d26bed2e16b5e3bd730fbdd9db7ca02f46ae2ae79	fig_cells.py, fig_slots.py, p2_analyze.py, p5_analyze.py, p7_analyze.py	
+outputs/s1/runs/gmA_s1/eval_p5vhs_logit.jsonl.gz	3980	146517	ea55758ed471cab38437faee6ea5a207bc1684030100bc88b62c82a2cfa1bf51	p5_analyze.py, p5b_posthoc.py	
+outputs/s1/runs/gmA_s1/eval_sealed_e3_logit.jsonl.gz	7008	258265	f41cbf9bcd880eb79304c1fd236dc498705327a25bc13c1112d4bb36f0d837bb	p4_analyze.py	
+outputs/s1/runs/gmA_s1/train_log.jsonl.gz	74	2451	0ecdce4deb759c0fa9e5b6d55f9fa247b2d1a464375bca8831f90a29a81e3f24	(training metadata; not read by the analyses)	
+outputs/s1/runs/gmA_s1/train_meta.json		653	2048b6ce19572dce668b9e42d1cef9af9316059a825fcb927a209928307e123e	(training metadata; not read by the analyses)	
+outputs/s1/runs/gmA_s2/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/gmA_s2/eval_e3_logit.jsonl.gz	14016	519336	2fb0eb585be879301648c2b0bbfd5a6d16918397bbf5342be815efa09136f7b5	fig_cells.py, fig_slots.py, p2_analyze.py, p5_analyze.py, p7_analyze.py	
+outputs/s1/runs/gmA_s2/eval_p5vhs_logit.jsonl.gz	3980	147726	30a2546a4a67a72ae553693952132b1ba0157da81218c1261f973fc394dc55ae	p5_analyze.py, p5b_posthoc.py	
+outputs/s1/runs/gmA_s2/eval_sealed_e3_logit.jsonl.gz	7008	259737	3589ad1c4d831e5810ad4b1c41c6644937a5dae2bc67f95cc7893fac79008303	p4_analyze.py	
+outputs/s1/runs/gmA_s2/train_log.jsonl.gz	74	2452	a6cf4639291ab41d85d53eef0a11824d92aabee87f7abb456f7cf2278903cc62	(training metadata; not read by the analyses)	
+outputs/s1/runs/gmA_s2/train_meta.json		653	5485994a4a401f73d74ebee706dc2ae6eac89fdab63407dff20dc18e05ca4bc0	(training metadata; not read by the analyses)	
+outputs/s1/runs/gmA_s3/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/gmA_s3/eval_e3_logit.jsonl.gz	14016	522886	a59a4931d95fbab27984a3968fd4cb1d155aec980cfa24e7e612881cd333cc02	p7_analyze.py	
+outputs/s1/runs/gmA_s3/train_log.jsonl.gz	74	2456	10be9b015429f0807d888a911b848b8ce9f9cec857e9c81e51362a060e1be0c8	(training metadata; not read by the analyses)	
+outputs/s1/runs/gmA_s3/train_meta.json		653	7fea0e92719c48e3b078a8c68b9b2cc34c1ec1c29e31423fdad25760a2cc7a5b	(training metadata; not read by the analyses)	
+outputs/s1/runs/gmbase/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	(completeness marker; not read by the released analyses)	
+outputs/s1/runs/gmbase/eval_e3_logit.jsonl.gz	14016	361792	a5428a7c1e8fe4eaf8903586865f41d520ea2b27f2dc8093fe5e1f39e1a2b84c	fig_cells.py, fig_slots.py, p2_analyze.py, p5_analyze.py	
+outputs/s1/runs/gmbase/eval_p5vhs_logit.jsonl.gz	3980	116440	c239f91a10b33dac7f57030de08df8ccc86e970c4973e85cd94f5a28c5526e18	p5_analyze.py, p5b_posthoc.py	
+outputs/s1/runs/gmbase/eval_sealed_e3_logit.jsonl.gz	7008	183487	5463a61fd3cb45bdf942561b5331c6b290273ec9843968471929ea9cc5b05c91	p4_analyze.py	
+outputs/s1/runs/ivA23_s1/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/ivA23_s1/eval_e3_logit.jsonl.gz	14016	436537	d20c01d4c21937a68f47f9593dba77b05537246cb5e4400e864d5ccaec2dcefa	fig_cells.py, fig_slots.py, p2_analyze.py, p5_analyze.py, p7_analyze.py	
+outputs/s1/runs/ivA23_s1/eval_p5vhs_logit.jsonl.gz	3980	137783	c42dbba210877da6e49372f21a648384267b4772647977e8cf934e712a6f65c7	p5_analyze.py, p5b_posthoc.py	
+outputs/s1/runs/ivA23_s1/eval_sealed_e3_logit.jsonl.gz	7008	219165	44f9e51a16017473de483af69e67bef8ec6b5a59289d8b2b19f4ff22fdaa9d2f	p4_analyze.py	
+outputs/s1/runs/ivA23_s1/train_log.jsonl.gz	74	2423	c5bf40be8bb052d1b2e610dd14c9319ac40541fdd3d059834767b41faa49c1bc	(training metadata; not read by the analyses)	
+outputs/s1/runs/ivA23_s1/train_meta.json		658	0a1d71ef4b727538e2e0a452d9a611939d0f86940431876cb3461daf53375d5b	(training metadata; not read by the analyses)	
+outputs/s1/runs/ivA23_s2/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/ivA23_s2/eval_e3_logit.jsonl.gz	14016	472810	5582f7898262f68a9bdb214552549c02402a0cace3427eabc3ec855206017099	fig_cells.py, fig_slots.py, p2_analyze.py, p5_analyze.py, p7_analyze.py	
+outputs/s1/runs/ivA23_s2/eval_p5vhs_logit.jsonl.gz	3980	137968	176e47d930469ccdaf2be194b2e3c5d15c28c74ba904f8d3e1a29a7c78dc405c	p5_analyze.py, p5b_posthoc.py	
+outputs/s1/runs/ivA23_s2/eval_sealed_e3_logit.jsonl.gz	7008	237102	dc6a2e7f27d4495027cb72d07be0d5b9311317366e3e8459a12a2573bfa79c53	p4_analyze.py	
+outputs/s1/runs/ivA23_s2/train_log.jsonl.gz	74	2426	14e4df52c9cc34ec46f92c377bb815709cd6037485d6d115e94832e26bcbb5d9	(training metadata; not read by the analyses)	
+outputs/s1/runs/ivA23_s2/train_meta.json		658	1b2d48b4621b8834854f1b2506b0e36d47b46a4b5a16827e04c44a5674bf5feb	(training metadata; not read by the analyses)	
+outputs/s1/runs/ivA23_s3/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/ivA23_s3/eval_e3_logit.jsonl.gz	14016	468360	06c12834ec32d036e74966e6ec058971993538c2e10cbd80af838ed65559435f	p7_analyze.py	
+outputs/s1/runs/ivA23_s3/train_log.jsonl.gz	74	2433	956251cb58e1f379d501c60ca07573e5e87c913a3c0690d41f37a1ec03114e02	(training metadata; not read by the analyses)	
+outputs/s1/runs/ivA23_s3/train_meta.json		658	1d8f14f11293dcf6c4394d6f14bcba4346b41e6f23fc27699ca46e3cb424ebaf	(training metadata; not read by the analyses)	
+outputs/s1/runs/ivA3edge_s1/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/ivA3edge_s1/eval_e3_logit.jsonl.gz	14016	438588	10d20a7f4a42414c778d49ddcb52d80eea0ac904d6bb256788c6a4c32b264c98	p7_analyze.py	
+outputs/s1/runs/ivA3edge_s1/train_log.jsonl.gz	74	2422	099f79038b19d84bd6cd88247c47c53bffc60b1b92b9dfd8985df49d611d9ff4	(training metadata; not read by the analyses)	
+outputs/s1/runs/ivA3edge_s1/train_meta.json		664	12c980b9190d132f791693ce114e099a7786d9d04a1ff41327164a3626a050e7	(training metadata; not read by the analyses)	
+outputs/s1/runs/ivA3edge_s2/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/ivA3edge_s2/eval_e3_logit.jsonl.gz	14016	456535	7176709afb72c3248270378055473bb6d2744b39529df4e7641142bd3dbb8563	p7_analyze.py	
+outputs/s1/runs/ivA3edge_s2/train_log.jsonl.gz	74	2426	b0fb75720fba07119b641734b77d539c44808b25ca6628c4831a50eebb2d9243	(training metadata; not read by the analyses)	
+outputs/s1/runs/ivA3edge_s2/train_meta.json		664	48244476c207891002a1374edffd817157700be7dd13d41bd09141a89677b5f9	(training metadata; not read by the analyses)	
+outputs/s1/runs/ivA3edge_s3/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/ivA3edge_s3/eval_e3_logit.jsonl.gz	14016	457870	fa31e48dad74cdf3c3939f0f132516d0776787132970d0530436eef8ff8ddc7a	p7_analyze.py	
+outputs/s1/runs/ivA3edge_s3/train_log.jsonl.gz	74	2428	e44a551d199590fd9e5b6a6c5b3b961e6fbf1f7edeb70749911aaa1ed59ba73f	(training metadata; not read by the analyses)	
+outputs/s1/runs/ivA3edge_s3/train_meta.json		664	651eb25cafd63cffcf6e7b365d3548b93e5257c618247b31c67c9aa161ff23b7	(training metadata; not read by the analyses)	
+outputs/s1/runs/ivA_s1/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/ivA_s1/eval_e3_logit.jsonl.gz	14016	461999	de37355eb0d0b9816d0d6cab84e2f305c30fa9dc511377b91cee0b627cc962e2	fig_cells.py, fig_slots.py, p2_analyze.py, p5_analyze.py, p7_analyze.py	
+outputs/s1/runs/ivA_s1/eval_p5vhs_logit.jsonl.gz	3980	134897	892a29fa131504590e0b7c13439c24a497956b6b6dc264e2f11b2271a3f75586	p5_analyze.py, p5b_posthoc.py	
+outputs/s1/runs/ivA_s1/eval_sealed_e3_logit.jsonl.gz	7008	232022	1e5186eb614bd874868be7d3ac895502282a382bc8ea93e590aa4baa61eaf132	p4_analyze.py	
+outputs/s1/runs/ivA_s1/train_log.jsonl.gz	74	2425	1526832452c648982295d6e276b2e31d9af0a599ee91b517baa90fa28403f342	(training metadata; not read by the analyses)	
+outputs/s1/runs/ivA_s1/train_meta.json		658	2f50a975d7588b70b280254d68daaecb591bc375097b42e5d5bc783e37edfbc9	(training metadata; not read by the analyses)	
+outputs/s1/runs/ivA_s2/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/ivA_s2/eval_e3_logit.jsonl.gz	14016	455135	3eb93356d4571a86933ed1f6145a4e8a966a55f12a4d36bb67231517a7dc05a4	fig_cells.py, fig_slots.py, p2_analyze.py, p5_analyze.py, p7_analyze.py	
+outputs/s1/runs/ivA_s2/eval_p5vhs_logit.jsonl.gz	3980	136758	4e791c54502e96a7a56d1073d37cbc5142167c7e372bcb6db76b38bfbc2c3b5d	p5_analyze.py, p5b_posthoc.py	
+outputs/s1/runs/ivA_s2/eval_sealed_e3_logit.jsonl.gz	7008	228765	f8983cafd0759568f1993ffdd204238b290731d9c422bf322c9963086b42084f	p4_analyze.py	
+outputs/s1/runs/ivA_s2/train_log.jsonl.gz	74	2432	eaa101ff48de44475bd791d6e4792b10ec236ce7274831cbabe56a88a47fae4e	(training metadata; not read by the analyses)	
+outputs/s1/runs/ivA_s2/train_meta.json		658	b24b21dd76d388fd648a30a719c1fad28d6ed9ce9c1786738387f56c824f9fc7	(training metadata; not read by the analyses)	
+outputs/s1/runs/ivA_s3/eval_e3_done		0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	p7_analyze.py	
+outputs/s1/runs/ivA_s3/eval_e3_logit.jsonl.gz	14016	473812	0d7a5daf9047dd6bdf31f3989faba8dd50628e996c1b689691401c17c8dc7161	p7_analyze.py	
+outputs/s1/runs/ivA_s3/train_log.jsonl.gz	74	2424	916647509652630d8931a83b3da7b13e7da00e5c806bc397edbc21fb830f9941	(training metadata; not read by the analyses)	
+outputs/s1/runs/ivA_s3/train_meta.json		658	89faecbd869290ea87c9bb5d521a2f4223a8c9c66ef672229160f83b67060743	(training metadata; not read by the analyses)	
+outputs/s1/runs/ivbase/eval_e3_logit.jsonl.gz	14016	425197	d476a4cab0c5507a217fe4c0930018377736627dd39cc2545208de8025e3e9f4	fig_cells.py, fig_slots.py, p2_analyze.py, p5_analyze.py	
+outputs/s1/runs/ivbase/eval_p5vhs_logit.jsonl.gz	3980	130420	a5624df8998e1ecd0db27f9792ceae3432a2598ae6993bfc34906ba9a0efd9d6	p5_analyze.py, p5b_posthoc.py	
+outputs/s1/runs/ivbase/eval_sealed_e3_logit.jsonl.gz	7008	213603	78a44a2acd7ae207b9cab80e25ae173a4e353302faa60e4c160bed6f5e32f4fd	p4_analyze.py	

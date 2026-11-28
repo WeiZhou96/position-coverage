@@ -1,5 +1,5 @@
-<h1 align="center">Position Coverage</h1>
-<h3 align="center">Why Multi-Image Vision-Language Models<br>Favor the First and Last Images</h3>
+<h1 align="center">Cover the Middle</h1>
+<h3 align="center">Training Data Decide Which Images<br>Multi-Image Vision-Language Models Check</h3>
 
 <p align="center">
   Wei Zhou<sup>1</sup> · Jian Chang<sup>1</sup> · Wenwei Xu<sup>1</sup> · Yong Huang<sup>2</sup> · Cong Lou<sup>1</sup> · Li Yang<sup>1</sup><br>
@@ -39,6 +39,7 @@
 - **The loss is positional.** Off-the-shelf models with 8 to 32 billion parameters detect a missing object better in the first and last images than in interior ones. After two-image fine-tuning, Qwen3-VL-8B detects a missing object at six images in **58%** of items when it is first and **35%** when it is last, but in only **2–8%** when it sits in slots 2–4.
 - **Longer inputs alone do not restore interior checking.** Qwen's interior AUROC is **0.840** with three-image edge-decisive training, **0.841** with 2-img, and **0.957** with 2+3-img, averaged over image counts four through six.
 - **Coverage transfers across image counts.** Training with two- and four-image items reaches **0.959** interior AUROC and **0.988** at the untrained three-image count; the small-dose design keeps **384** three-image items, about one eighth, and recovers **62%** of the interior AUROC gain.
+- **The separation from image count holds in three families.** With three seeds per design, edge-decisive training leaves interior AUROC at the two-image level in Qwen3-VL (**−0.000**) and InternVL3.5 (**−0.002**), while interior coverage adds **0.112** and **0.103**; in Gemma 3, interior coverage adds **0.170** beyond edge-decisive training.
 - **The effect replicates on held-out images.** Interior coverage improves interior AUROC by **0.106**, **0.103**, and **0.200** for Qwen3-VL, InternVL3.5, and Gemma 3, respectively, on images evaluated once.
 
 ## Study design
@@ -143,6 +144,7 @@ Off-the-shelf models with **24–32 billion parameters** retain the positional a
 | `scripts/` | Data builders, training, evaluation, analyses (below) |
 | `tests/` | Unit tests for the predicate logic and the null model |
 | `assets/` | Paper figures and animations of measured outputs |
+| `data_release/` | Generated evaluation and training items and the model outputs analyzed in the paper ([details](data_release/README.md)) |
 | `LICENSE` | MIT License |
 
 ## Setup
@@ -165,6 +167,10 @@ Place the datasets under `data/raw/`:
 - Visual Haystacks, single-needle split (`data/raw/visual_haystacks/`, or `VHS_ROOT`)
 
 The CLEVR and COCO builders read paths from `configs/sources.yaml`. The Visual Haystacks builder also accepts `COCO_ROOT` for the COCO image location and `VHS_ROOT` for its source data.
+
+### Released items and outputs
+
+`data_release/` contains the generated items and the model outputs behind the paper's numbers, so the analyses can be rerun without GPUs. Images and model weights are not included; image paths are relative to an image root. `python data_release/restore.py` unpacks the files into `data/` and `outputs/`; see [data_release/README.md](data_release/README.md) for the contents, the image layout, and the restore options.
 
 ### Model configuration
 
@@ -208,7 +214,7 @@ python scripts/sealed_build.py --extract      # held-out image groups
 
 ### 2. Fine-tune with LoRA
 
-The commands use seed 1. Repeat each design with `--seed 2` for the two-seed results.
+The commands use seed 1. Repeat each design with `--seed 2` for the two-seed results, and the 2-img, edge-decisive, and 2+3-img designs of all three families with `--seed 3` for the three-seed replication.
 
 ```bash
 # training (LoRA, two seeds per design); run name = <name>_s<seed>
@@ -244,6 +250,7 @@ All filenames below are in `scripts/`.
 | Real example and all image groups | Existing evaluation outputs | `fig_example.py` |
 | Coverage vs. image count, dose, answer bias | `p1_build.py` | `p1_analyze.py`, `p1_auroc.py`, `p1_posthoc.py`, `fig_cells.py` |
 | Held-out confirmation | `sealed_build.py`, `s1_eval.py --data sealed_e3` | `p4_analyze.py` |
+| Count vs. coverage, three families, three seeds | `s1_eval.py --data e3` | `p7_analyze.py` |
 | Probes and attention | `p3_extract.py` | `p3_analyze.py` |
 | Stated-fact supervision, untrained predicates | `dx_force_eval.py`, `dx_ops_build.py` | `e3_analyze.py`, `e3_posthoc.py`, `dx_force_analyze.py`, `dx_ops_analyze.py` |
 | Larger zero-shot models | `p5_e3subset_build.py`, `s1_eval.py --data p5e3` | `p5_analyze.py` |
@@ -262,7 +269,7 @@ python -m pytest tests
 
 ```bibtex
 @misc{zhou2026positioncoverage,
-  title = {Position Coverage: Why Multi-Image Vision-Language Models Favor the First and Last Images},
+  title = {Cover the Middle: Training Data Decide Which Images Multi-Image Vision-Language Models Check},
   author = {Zhou, Wei and Chang, Jian and Xu, Wenwei and Huang, Yong and Lou, Cong and Yang, Li},
   year = {2026},
   howpublished = {\url{https://github.com/WeiZhou96/position-coverage}}
@@ -271,7 +278,7 @@ python -m pytest tests
 
 ## Acknowledgments and data
 
-The displayed scene thumbnails are from **CLEVR** (Johnson et al., CVPR 2017), licensed under **CC BY 4.0**; they have been resized and arranged for visualization. The study also uses **COCO 2017** and **Visual Haystacks** (Wu et al., ICLR 2025). We thank the dataset and model authors. The datasets themselves are not distributed with this repository.
+The displayed scene thumbnails are from **CLEVR** (Johnson et al., CVPR 2017), licensed under **CC BY 4.0**; they have been resized and arranged for visualization. The study also uses **COCO 2017** and **Visual Haystacks** (Wu et al., ICLR 2025). We thank the dataset and model authors. The datasets themselves are not distributed with this repository; the released items refer to their images by relative path.
 
 ## License
 
